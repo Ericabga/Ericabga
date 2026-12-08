@@ -1,16 +1,18 @@
 ## Hi there 👋
 
 <!--
-**Ericabga/Ericabga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Érica Guimarães 👋
 
-Here are some ideas to get you started:
+🎓 Estudante de Engenharia de Software na Universidade Católica do Salvador (UCSal).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em Análise de Sistemas, Banco de Dados, Governança de TI e Qualidade de Software. Busco desenvolver meus conhecimentos e adquirir experiência prática, participando de projetos e criando soluções tecnológicas.
+
+### 💻 Tecnologias e ferramentas
+- Java
+- SQL e PostgreSQL
+- Git e GitHub
+
+
+### 🚀 Objetivo
+Estou em constante aprendizado, buscando novos desafios, aprimoramento profissional e oportunidades para aplicar meus conhecimentos na área de tecnologia.
+--
